@@ -6,13 +6,13 @@ This file is on the public repo's `main` branch and documents all three repos. R
 
 ## Where things live
 
-The workshop is split across **one public repo and two private repos**, so the facilitator and participant material is not visible to everyone.
+The workshop is split across **two public repos and one private repo**, so the facilitator material (and the trust-challenge reveal) is not visible to everyone.
 
 | Repo / branch | Visibility | Folder it holds | Audience | Purpose |
 |---|---|---|---|---|
 | `adstalwar04/stc2026`, branch `main` | Public | `1_prerequisites/`, `README.md`, `CLAUDE.md`, `.gitignore` | Participants, before the session | Setup guides and the Atlassian content participants create. Entry point and this file. |
 | `adstalwar04/stc2026`, branch `gh-pages` | Public | `0_promo/`, root `index.html` | Public marketing | The single-slide promo page, served by GitHub Pages. |
-| `adstalwar04/stc2026-participants`, branch `main` | **Private** | `2_participants/`, root `README.md` | Registered attendees | Handout, starter workspace, finished module files, plugin, cheat sheet. Access is by invitation (repo collaborators). |
+| `adstalwar04/stc2026-participants`, branch `main` | Public (since 30 Nov 2026) | `2_participants/`, root `README.md` | Attendees | Handout, starter workspace, finished module files, plugin, cheat sheet. No invitation needed. |
 | `adstalwar04/stc2026-facilitator`, branch `main` | **Private** | `3_facilitator/`, root `README.md` | Facilitator only | Run sheets, session listing, trust-challenge reveal. |
 
 **Live promo page:** https://adstalwar04.github.io/stc2026/ (GitHub Pages, served from the root of `gh-pages`).
@@ -21,15 +21,15 @@ Notes:
 
 - `gh-pages` is an **orphan branch**: it shares no history with `main`. Do not merge it into `main`.
 - The public repo had `participants` and `Facilitator` branches earlier. They were moved to the private repos above and deleted from the public repo. Commits made public before the move may stay reachable by SHA, so assume the reveal was seen. Do not recreate those branches in the public repo.
-- Docs refer to `1_prerequisites/`, `2_participants/`, and `3_facilitator/` as sibling folders. Because they are now in different repos, a working copy needs all three side by side in one folder. The two private repos' READMEs say so. `3_facilitator/seed_atlassian.py` reads `1_prerequisites/atlassian_seed/`.
+- Docs refer to `1_prerequisites/`, `2_participants/`, and `3_facilitator/` as sibling folders. Because they are now in different repos, a working copy needs all three side by side in one folder. The participants and facilitator READMEs say so. `3_facilitator/seed_atlassian.py` reads `1_prerequisites/atlassian_seed/`.
 - GitHub Pages is on and serves `gh-pages`. A push to that branch republishes the page in about a minute.
-- To let an attendee see participant material, add them as a collaborator on `stc2026-participants`. Never add attendees to `stc2026-facilitator`.
+- `stc2026-participants` is public, so attendees need no invitation. Never add attendees to `stc2026-facilitator`, and never put the reveal in the participants repo: it is public.
 
 ## What each folder contains
 
 ### `stc2026`, branch `main` (public)
 
-- `README.md`: the attendee-facing entry point: the title, the workshop page link, the order of the prerequisite guides, and a line saying the organizer shares session materials with attendees. It deliberately has no folder map and links to no private repo.
+- `README.md`: the attendee-facing entry point: the title, the workshop page link, the order of the prerequisite guides, and a link to the public participants repo. It deliberately has no folder map; it links to the public participants repo and never to the facilitator repo.
 - `1_prerequisites/README.md`: the order of the three guides (about 90 minutes in total).
 - `1_prerequisites/SETUP_GUIDE.md`: install VS Code and Python 3, sign in to Copilot Free, trust the workspace, check settings, troubleshoot.
 - `1_prerequisites/ATLASSIAN_SETUP.md`: free Atlassian site, Jira project `BRT`, Confluence space `BRT`, connect the Atlassian MCP server.
@@ -49,7 +49,7 @@ Notes:
 - `0_promo/_build/build_promo.py`: embeds the images into the template and writes `workshop_promo.html`. Needs Python 3 and Pillow.
 - `0_promo/_build/mascots/`, `stc_india_logo.svg`: the source images (the mascots are 8 PNGs, about 8 MB).
 
-### `stc2026-participants` (private, branch `main`)
+### `stc2026-participants` (public, branch `main`)
 
 - `2_participants/PARTICIPANT_HANDOUT.md`: the two-hour run sheet for participants. Generated from the facilitator run sheet with the facilitator notes removed.
 - `2_participants/brightside_workspace/`: the starter project (source material and the stale page).

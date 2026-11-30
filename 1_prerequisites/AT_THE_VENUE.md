@@ -17,7 +17,7 @@ You get the full workshop on any of these. Pairs mix them: one laptop drives, th
 | You bring | You do | Before the day |
 |---|---|---|
 | **A laptop** (recommended) | Every hands-on step in VS Code with GitHub Copilot Free. | All three prerequisite guides, plus the checklist below. |
-| **A phone or tablet** | Pair with a laptop owner as the navigator. Read the files and the handout on your phone. Do the worksheet exercises. VS Code with Copilot does not run on a phone, so you do not build the files yourself. | A GitHub account, signed in to the **GitHub Mobile** app or the browser. Accept the organizer's invitation to the participant materials. Download the worksheet and source pack (see below). |
+| **A phone or tablet** | Pair with a laptop owner as the navigator. Read the files and the handout on your phone. Do the worksheet exercises. VS Code with Copilot does not run on a phone, so you do not build the files yourself. | Open the participants repo in the **GitHub Mobile** app or the browser. Download the worksheet and source pack (see below). |
 | **A notebook and pen** | Pair with a laptop owner as the navigator. Do the paper version of each exercise from the worksheet. | Print the worksheet and source pack, or ask the organizer for a printed copy. |
 
 Nobody is left out. The facilitator shows every step on the big screen, and you receive every finished file afterwards.
@@ -47,7 +47,7 @@ If you have no mobile data, tell your partner at the start. The partner's hotspo
 
 ## Phone and paper: what to download or print
 
-From the participant materials (the organizer sends the link):
+From the participants repo, <https://github.com/adstalwar04/stc2026-participants>:
 
 1. `2_participants/PARTICIPANT_HANDOUT.md`: the run sheet.
 2. `2_participants/PAPER_AND_MOBILE_WORKSHEET.md`: one short exercise per module, for phone or paper.
