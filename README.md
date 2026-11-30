@@ -14,8 +14,11 @@ Do the prerequisites **at least 24 hours before** the session. They take about 9
 2. Follow [`SETUP_GUIDE.md`](1_prerequisites/SETUP_GUIDE.md): VS Code, Python 3, and GitHub Copilot Free.
 3. Follow [`ATLASSIAN_SETUP.md`](1_prerequisites/ATLASSIAN_SETUP.md): a free Atlassian site, connected to VS Code.
 4. Follow [`PREREQUISITE_CREATE_CONFLUENCE_AND_JIRA.md`](1_prerequisites/PREREQUISITE_CREATE_CONFLUENCE_AND_JIRA.md): create the Confluence pages and Jira tickets with two paste-in prompts.
+5. Read [`AT_THE_VENUE.md`](1_prerequisites/AT_THE_VENUE.md): the room has **no Wi-Fi for participants**, so you use your own mobile hotspot, and every download and sign-in happens at home. It also covers taking part with a phone or with pen and paper.
 
 The organizer shares the materials you use during the session with registered attendees.
+
+Coming with a phone or a notebook instead of a laptop? Read step 5 first. You still take part.
 
 If you cannot finish steps 3 or 4, come anyway. You will watch those parts and keep everything else.
 

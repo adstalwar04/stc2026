@@ -71,7 +71,11 @@ The workshop's hooks and MCP server are small Python scripts. They use only the 
 
 ## Step 4: Get the workshop folder (2 minutes)
 
-1. Copy the workshop folder (the one that holds `1_prerequisites` and `2_participants`) to your computer, for example `Documents/STC India Annual Summit 2026 - AI Workshop`.
+1. Make one workshop folder on your computer, for example `Documents/STC India Annual Summit 2026 - AI Workshop`. Put two folders in it, side by side:
+   - `1_prerequisites`: from this public repo. On GitHub select **Code > Download ZIP**, unzip, and copy the folder.
+   - `2_participants`: from the participant materials the organizer shares with you. Accept the GitHub invitation first: **invitations expire after 7 days**. Then **Code > Download ZIP** on that repo, unzip, and copy the folder.
+
+   Do this at home. The venue has no Wi-Fi for participants (see `AT_THE_VENUE.md`).
 2. Open a terminal in the workshop folder and run the checker:
 
 ```
@@ -134,12 +138,19 @@ If you cannot, or your employer blocks it, skip this step. You watch the Atlassi
 
 ---
 
+## Step 9: Get ready for the room (5 minutes)
+
+The venue has shared charging points and **no Wi-Fi for participants**. You use your own phone hotspot. Read `AT_THE_VENUE.md` and tick its laptop checklist: VS Code updated, auto-updates off for the day, cloud sync paused, laptop charged.
+
+---
+
 ## Troubleshooting
 
 | Symptom | Cause | Fix |
 |---|---|---|
 | No Chat icon | Copilot extension hidden or old VS Code | Update VS Code. Extensions view > search "GitHub Copilot Chat" > Install. |
 | "Sign in" loops | Browser blocked the callback | Use **Accounts** (bottom-left person icon) > Sign in with GitHub. Allow the pop-up. |
+| Chat is slow or times out at the venue | Weak hotspot signal, or the laptop is downloading updates | Move the phone nearer a window. Pause updates and cloud sync (`AT_THE_VENUE.md`). Share your partner's hotspot. |
 | Chat says you reached a limit | Free quota used | Pair with a neighbour for the rest of the session. Resets monthly. |
 | Agent mode missing from the picker | Organization policy | Ask IT whether "agent mode" is enabled for your Copilot plan. |
 | MCP server shows an error | `python3` not found | Put the command from `check_setup.py` into `.vscode/mcp.json`. Run **MCP: List Servers** > **Show Output**. |

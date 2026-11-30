@@ -34,6 +34,7 @@ Notes:
 - `1_prerequisites/SETUP_GUIDE.md`: install VS Code and Python 3, sign in to Copilot Free, trust the workspace, check settings, troubleshoot.
 - `1_prerequisites/ATLASSIAN_SETUP.md`: free Atlassian site, Jira project `BRT`, Confluence space `BRT`, connect the Atlassian MCP server.
 - `1_prerequisites/PREREQUISITE_CREATE_CONFLUENCE_AND_JIRA.md`: two paste-in prompts that make the AI create 3 Confluence pages and 4 Jira tickets, plus a manual route.
+- `1_prerequisites/AT_THE_VENUE.md`: venue constraints (no participant Wi-Fi, own mobile hotspots, shared charging points, presenter link up to 7 Mbps), the laptop, phone, and pen-and-paper ways to take part, and the at-home download checklist. Points to `2_participants/PAPER_AND_MOBILE_WORKSHEET.md`.
 - `1_prerequisites/check_setup.py`: tests the participant's computer. Run from the workshop root.
 - `1_prerequisites/atlassian_seed/content/`: Markdown for the 3 pages and the Jira tickets.
 - `1_prerequisites/atlassian_seed/confluence_pages/`, `jira/issues.json`: the same content as Confluence storage HTML and JSON. Used by the facilitator's seed script.
@@ -56,6 +57,7 @@ Notes:
 - `2_participants/solution/`: every finished file (instructions, skill, agents, hooks, MCP server, final page). It is a complete, working workspace.
 - `2_participants/plugin/brightside-docs-kit/`: the same pieces packaged as a Claude-format plugin that VS Code reads.
 - `2_participants/CONCEPT_CHEATSHEET.md`: the same ideas in other AI tools.
+- `2_participants/PAPER_AND_MOBILE_WORKSHEET.md`: one exercise per block for participants on a phone or with pen and paper. It references the source files rather than copying their facts, and never contains the reveal.
 
 ### `stc2026-facilitator` (private, branch `main`)
 
@@ -75,6 +77,12 @@ Notes:
 6. **Do not spread the reveal.** `trust_challenge_evidence.md` and `reveal_comment.md` stay in the private facilitator repo only. Never copy them into the public repo or the participants repo.
 7. **Do not commit** `.DS_Store`, `__pycache__`, or tokens. No real company data anywhere: the workshop is fictional.
 8. **Use the GitHub noreply address for commits** (set repo-local `user.name` and `user.email`). Do not use a work email.
+
+## Venue constraints (STC India Annual Summit 2026)
+
+- No Wi-Fi for participants: they use their own mobile hotspots. The facilitator gets a connection of up to 7 Mbps for the demo screen.
+- Common (shared) charging points, rectangular tables. Participants may bring a laptop, a phone, or only a notebook and pen.
+- So: every download and sign-in is a prerequisite, never an in-room step. Any new exercise needs a phone and a paper path in `PAPER_AND_MOBILE_WORKSHEET.md`.
 
 ## Known unknowns (verify before each run)
 
