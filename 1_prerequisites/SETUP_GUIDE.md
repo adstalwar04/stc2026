@@ -73,7 +73,7 @@ The workshop's hooks and MCP server are small Python scripts. They use only the 
 
 1. Make one workshop folder on your computer, for example `Documents/STC India Annual Summit 2026 - AI Workshop`. Put two folders in it, side by side:
    - `1_prerequisites`: from this public repo. On GitHub select **Code > Download ZIP**, unzip, and copy the folder.
-   - `2_participants`: from the participant materials the organizer shares with you. Accept the GitHub invitation first: **invitations expire after 7 days**. Then **Code > Download ZIP** on that repo, unzip, and copy the folder.
+   - `2_participants`: from the participants repo, <https://github.com/adstalwar04/stc2026-participants>. Select **Code > Download ZIP**, unzip, and copy the folder.
 
    Do this at home. The venue has no Wi-Fi for participants (see `AT_THE_VENUE.md`).
 2. Open a terminal in the workshop folder and run the checker:
