@@ -2,7 +2,7 @@
 """Build workshop_deck.html: the facilitator's slide deck for the 2-hour workshop.
 
 One self-contained file (mascots and logo embedded). Needs Python 3 and Pillow.
-Mascots and logo come from the public repo's gh-pages branch, folder
+Mascots and logo come from this repo's gh-pages branch, folder
 0_promo/_build/. Point MASCOT_DIR at the mascots folder and LOGO at the SVG:
 
     MASCOT_DIR=/path/to/mascots LOGO=/path/to/stc_india_logo.svg python3 build_deck.py

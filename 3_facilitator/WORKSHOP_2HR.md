@@ -3,11 +3,11 @@
 Participants follow `2_participants/PARTICIPANT_HANDOUT.md`, a shorter version of this sheet without the facilitator notes.
 
 **Length:** 120 minutes, no break (stand up for 2 minutes after Module 3).
-**Same use case and tool** as `WORKSHOP_GUIDE.md`: the Brightside time-off page, VS Code, Copilot Free.
+**Same use case and tool** as `../WORKSHOP_GUIDE.md`: the Brightside time-off page, VS Code, Copilot Free.
 **Devices:** participants may bring a laptop, a phone, or pen and paper. Phone and paper participants navigate for a laptop pair and use `2_participants/PAPER_AND_MOBILE_WORKSHEET.md`.
 **What changes:** participants **apply, read, and adapt** finished files instead of writing each one from scratch. One command copies a module's files into the workspace. Every module still ends with a visible test.
 
-Concept detail, discussion questions, and troubleshooting live in `WORKSHOP_GUIDE.md`. This sheet is the run sheet.
+Concept detail, discussion questions, and troubleshooting live in `../WORKSHOP_GUIDE.md`. This sheet is the run sheet.
 
 ## The line to repeat
 
@@ -195,7 +195,7 @@ Use the brightside-doc-tools tools on docs/how-to-request-time-off.md. Report lo
 2. Install the plugin from its folder: **Agent Customizations** editor > Plugins > **Install a plugin from source**. (The experimental `chat.pluginLocations` setting also works.)
 3. Open a clean copy of the starter. Type `/` and show `page-claim-check` appearing. Open **MCP: List Servers** and show the plugin's server.
 
-Participants who want to try it later follow Module 6 in `3_facilitator/WORKSHOP_GUIDE.md`.
+Participants who want to try it later follow Module 6 in `WORKSHOP_GUIDE.md` at the repo root.
 
 ---
 
