@@ -1,0 +1,12 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "type": "command",
+        "command": "python3 .github/hooks/log_payload.py",
+        "windows": "python .github/hooks/log_payload.py",
+        "timeout": 10
+      }
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "brightside-doc-tools": {
+      "command": "python3",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/mcp/doc_tools_server.py"]
+    }
+  }
+}

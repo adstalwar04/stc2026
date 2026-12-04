@@ -1,0 +1,6 @@
+{
+  "name": "brightside-docs-kit",
+  "version": "1.0.0",
+  "description": "Claim checking, a read-only reviewer agent, doc lint hooks, and doc-tools MCP for Brightside how-to pages.",
+  "author": { "name": "Workshop facilitator" }
+}

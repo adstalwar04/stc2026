@@ -1,0 +1,20 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "type": "command",
+        "command": "python3 .github/hooks/guard_evidence.py",
+        "windows": "python .github/hooks/guard_evidence.py",
+        "timeout": 10
+      }
+    ],
+    "PostToolUse": [
+      {
+        "type": "command",
+        "command": "python3 .github/hooks/lint_doc.py",
+        "windows": "python .github/hooks/lint_doc.py",
+        "timeout": 15
+      }
+    ]
+  }
+}
